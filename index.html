@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Guide - Office, AI, CapCut, PDF, YouTube, Design</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+.vc{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:#000;border-radius:8px}
+.vc iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}
+.dl:hover{transform:scale(1.03);transition:.2s}
+</style>
+</head>
+<body class="bg-gray-50">
+
+<!-- Zoom +/- Right Edge -->
+<div style="position:fixed;top:50%;right:5px;transform:translateY(-50%);z-index:9999;display:flex;flex-direction:column;gap:6px;">
+<button onclick="cz(10)" style="background:#3b82f6;color:#fff;border:none;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:16px;font-weight:bold;box-shadow:0 2px 8px rgba(0,0,0,.3)">+</button>
+<button onclick="cz(-10)" style="background:#ef4444;color:#fff;border:none;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:16px;font-weight:bold;box-shadow:0 2px 8px rgba(0,0,0,.3)">−</button>
+</div>
+
+<!-- Header -->
+<header class="bg-blue-700 text-white py-4 text-center">
+<h1 class="text-2xl md:text-3xl font-bold">💻 Complete All-in-One Guide</h1>
+<p class="text-blue-200 text-sm mt-1">Office | AI + Mic | CapCut | PDF Tools | YouTube | Design | Drivers</p>
+</header>
+
+<!-- Nav Tabs -->
+<nav class="bg-white shadow sticky top-0 z-50">
+<div class="flex flex-wrap justify-center gap-1 p-2 text-xs">
+<button onclick="showTab('sec-office')" class="px-2 py-1 bg-orange-500 text-white rounded">📊 Office Download</button>
+<button onclick="autoHide()" id="ahBtn" class="px-2 py-1 bg-gray-800 text-white rounded">👁️ Auto Hide</button>
+<button onclick="showTab('sec-course')" class="px-2 py-1 bg-cyan-600 text-white rounded">📚 90-Day Course</button>
+<button onclick="showTab('sec-ai')" class="px-2 py-1 bg-violet-600 text-white rounded">🤖 AI + Mic</button>
+<button onclick="showTab('sec-pdf')" class="px-2 py-1 bg-amber-600 text-white rounded">📄 PDF Tools</button>
+<button onclick="showTab('sec-capcut')" class="px-2 py-1 bg-pink-600 text-white rounded">🎬 CapCut</button>
+<button onclick="showTab('sec-yt')" class="px-2 py-1 bg-red-600 text-white rounded">📹 YouTube Auto</button>
+<button onclick="showTab('sec-design')" class="px-2 py-1 bg-yellow-600 text-white rounded">🎨 Design Course</button>
+<button onclick="showTab('sec-win')" class="px-2 py-1 bg-green-600 text-white rounded">🖥️ Windows+Drivers</button>
+</div>
+</nav>
+
+<!-- MAIN -->
+<div id="mainContent" class="max-w-6xl mx-auto px-4 py-6 space-y-6">
+
+<!-- ============ OFFICE DIRECT DOWNLOAD ============ -->
+<section id="sec-office">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-orange-700 cursor-pointer" onclick="tog(this)">📊 Office – Single Click Direct Download ▼</h2>
+<div class="mt-4">
+<p class="text-sm text-gray-600 mb-4">⬇️ Ek click karo – download shuru! Website par nahi le jayega.</p>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+<button onclick="directDL('https://archive.org/download/office-2003-professional-edition/Office2003.iso')" class="dl bg-blue-600 text-white p-4 rounded-lg font-bold text-center">⬇️ Office 2003<br><span class="text-xs font-normal">Direct Download</span></button>
+<button onclick="directDL('https://archive.org/download/microsoft-office-2007/Office2007.iso')" class="dl bg-green-600 text-white p-4 rounded-lg font-bold text-center">⬇️ Office 2007<br><span class="text-xs font-normal">Direct Download</span></button>
+<button onclick="directDL('https://archive.org/download/office-2010-professional-plus/Office2010.iso')" class="dl bg-purple-600 text-white p-4 rounded-lg font-bold text-center">⬇️ Office 2010<br><span class="text-xs font-normal">Direct Download</span></button>
+<button onclick="directDL('https://archive.org/download/office-2013-professional-plus/Office2013.iso')" class="dl bg-orange-600 text-white p-4 rounded-lg font-bold text-center">⬇️ Office 2013<br><span class="text-xs font-normal">Direct Download</span></button>
+<button onclick="directDL('https://archive.org/download/office-2016-professional-plus/Office2016.iso')" class="dl bg-red-600 text-white p-4 rounded-lg font-bold text-center">⬇️ Office 2016<br><span class="text-xs font-normal">Direct Download</span></button>
+<button onclick="directDL('https://archive.org/download/office-2019-professional-plus/Office2019.iso')" class="dl bg-indigo-600 text-white p-4 rounded-lg font-bold text-center">⬇️ Office 2019<br><span class="text-xs font-normal">Direct Download</span></button>
+<button onclick="directDL('https://archive.org/download/office-2021-professional-plus/Office2021.iso')" class="dl bg-cyan-600 text-white p-4 rounded-lg font-bold text-center">⬇️ Office 2021<br><span class="text-xs font-normal">Direct Download</span></button>
+<a href="https://www.libreoffice.org/donate/dl/win-x86_64/25.2.4/en/LibreOffice_25.2.4_Win_x86-64.msi" class="dl bg-green-700 text-white p-4 rounded-lg font-bold text-center">⬇️ LibreOffice Free<br><span class="text-xs font-normal">Direct .msi Download</span></a>
+<a href="https://wps-office.en.softonic.com/download" class="dl bg-teal-600 text-white p-4 rounded-lg font-bold text-center">⬇️ WPS Office Free<br><span class="text-xs font-normal">Direct Download</span></a>
+</div>
+</div></div>
+</section>
+
+<!-- ============ 90-DAY COURSE (COMPLETE DETAIL) ============ -->
+<section id="sec-course">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-cyan-700 cursor-pointer" onclick="tog(this)">📚 90-Day Office Management Diploma – Complete Detail ▼</h2>
+<div class="mt-4">
+
+<!-- Download & Share Buttons -->
+<div class="flex flex-wrap gap-2 mb-4">
+<button onclick="generatePDF()" class="bg-cyan-600 text-white px-4 py-2 rounded font-bold text-sm">📥 Download Complete PDF</button>
+<button onclick="shareThis('WhatsApp')" class="bg-green-600 text-white px-4 py-2 rounded font-bold text-sm">📤 WhatsApp Share</button>
+<button onclick="shareThis('Facebook')" class="bg-blue-600 text-white px-4 py-2 rounded font-bold text-sm">📘 Facebook Share</button>
+<button onclick="shareThis('Status')" class="bg-pink-600 text-white px-4 py-2 rounded font-bold text-sm">📱 Status/Story</button>
+<button onclick="window.print()" class="bg-gray-600 text-white px-4 py-2 rounded font-bold text-sm">🖨️ Print PDF</button>
+</div>
+
+<!-- ===== MONTH 1: MS WORD ===== -->
+<div class="mb-6">
+<h3 class="text-lg font-bold text-blue-800 bg-blue-100 p-3 rounded cursor-pointer" onclick="tog(this)">📘 Month 1: MS Word Complete (Day 1-30) ▼</h3>
+<div class="mt-2 space-y-2 text-sm">
+
+<div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+<strong>📅 Day 1-2: MS Word Introduction</strong>
+<p>• Word kholna, Interface samajhna (Ribbon, Tabs, Rulers)</p>
+<p>• New document banana, Save karna (Ctrl+S), Save As</p>
+<p>• File kholna, Close karna, Recent files</p>
+</div>
+
+<div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+<strong>📅 Day 3-4: Text Formatting</strong>
+<p>• Font change (Arial, Times), Size badhana (Ctrl+])</p>
+<p>• Bold (Ctrl+B), Italic (Ctrl+I), Underline (Ctrl+U)</p>
+<p>• Text color, Highlight, Strikethrough</p>
+<p>• Alignment: Left, Center, Right, Justify (Ctrl+L/E/R/J)</p>
+</div>
+
+<div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+<strong>📅 Day 5-6: Paragraph & Page Setup</strong>
+<p>• Line spacing (1.0, 1.5, 2.0), Paragraph spacing</p>
+<p>• Bullets & numbering, Indent (Tab key)</p>
+<p>• Page margins (Normal, Narrow, Wide)</p>
+<p>• Page size (A4, Legal, Letter), Orientation (Portrait/Landscape)</p>
+<p>• Header & Footer, Page numbers</p>
+</div>
+
+<div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+<strong>📅 Day 7-8: Tables</strong>
+<p>• Table insert karna (Insert → Table)</p>
+<p>• Rows/Columns add/delete karna</p>
+<p>• Table design, borders, shading</p>
+<p>• Merge cells, Split cells</p>
+<p>• Table se bill format banana practice</p>
+</div>
+
+<div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+<strong>📅 Day 9-10: Images & Shapes</strong>
+<p>• Picture insert (Insert → Pictures)</p>
+<p>• Image resize, crop, wrap text</p>
+<p>• Shapes insert (Rectangle, Circle, Arrow)</p>
+<p>• WordArt, Text Box, SmartArt</p>
+</div>
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 11-12: Urdu Typing Setup</strong>
+<p>• Windows me Urdu keyboard add karna (Settings → Language)</p>
+<p>• Phonetic keyboard layout seekhna</p>
+<p>• Urdu font install (Jameel Noori Nastaleeq)</p>
+<p>• Alt+Shift se language switch karna</p>
+<p>• Urdu typing practice (30 min daily)</p>
+</div>
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 13-14: Urdu Document Banana</strong>
+<p>• Right-to-Left alignment set karna</p>
+<p>• Urdu letter/application likhna</p>
+<p>• Urdu me heading & formatting</p>
+<p>• Mixed Urdu-English document</p>
+</div>
+
+<div class="bg-orange-50 p-3 rounded border-l-4 border-orange-500">
+<strong>📅 Day 15-16: 💡 Bijli Ka Bill Banana</strong>
+<p>• Table se bill format banana (Company name, Units, Amount)</p>
+<p>• Columns: Meter No, Previous, Current, Units, Rate, Total</p>
+<p>• Header me company logo + address</p>
+<p>• Footer me terms & conditions</p>
+<p>• Print preview check karna</p>
+</div>
+
+<div class="bg-orange-50 p-3 rounded border-l-4 border-orange-500">
+<strong>📅 Day 17-18: 🔥 Gas + Telephone Bill</strong>
+<p>• Gas bill template (Sui Gas Company format)</p>
+<p>• Telephone bill (PTCL style format)</p>
+<p>• Formulas use: Total = Units × Rate</p>
+<p>• Professional borders & design</p>
+</div>
+
+<div class="bg-pink-50 p-3 rounded border-l-4 border-pink-500">
+<strong>📅 Day 19-20: 📄 CV / Resume Banana</strong>
+<p>• Professional CV layout (Name, Photo, Contact)</p>
+<p>• Sections: Objective, Education, Experience, Skills</p>
+<p>• Table se clean design banana</p>
+<p>• PDF me save karna (File → Save As → PDF)</p>
+</div>
+
+<div class="bg-pink-50 p-3 rounded border-l-4 border-pink-500">
+<strong>📅 Day 21-22: 📋 Domicile Certificate</strong>
+<p>• Official domicile format samajhna</p>
+<p>• Government document style use karna</p>
+<p>• Borders, Stamps area, Signature lines</p>
+<p>• Watermark add karna (Design → Watermark)</p>
+</div>
+
+<div class="bg-pink-50 p-3 rounded border-l-4 border-pink-500">
+<strong>📅 Day 23-24: 📊 Attendance Sheet</strong>
+<p>• Monthly attendance table banana</p>
+<p>• Columns: Name, 1-31 dates, Total Present</p>
+<p>• Checkmarks (✓) aur crosses (✗) use karna</p>
+<p>• Print-ready A4 landscape format</p>
+</div>
+
+<div class="bg-purple-50 p-3 rounded border-l-4 border-purple-500">
+<strong>📅 Day 25-26: ✉️ Mail Merge</strong>
+<p>• Mail Merge kya hai (ek letter, 100 logon ko bhejo)</p>
+<p>• Step 1: Main document banana (letter)</p>
+<p>• Step 2: Data source banana (Excel list)</p>
+<p>• Step 3: Fields insert karna (Name, Address)</p>
+<p>• Step 4: Preview & Print/Email</p>
+</div>
+
+<div class="bg-purple-50 p-3 rounded border-l-4 border-purple-500">
+<strong>📅 Day 27-28: 🎨 Front Page Design</strong>
+<p>• Decorative title page banana (Project/Assignment ke liye)</p>
+<p>• Borders & page color use karna</p>
+<p>• Cover page templates use karna (Insert → Cover Page)</p>
+<p>• Custom design banana (Shapes + Text + Colors)</p>
+</div>
+
+<div class="bg-gray-100 p-3 rounded border-l-4 border-gray-500">
+<strong>📅 Day 29-30: 📝 Revision & Practice Test</strong>
+<p>• Sab topics ki practice (Bill, CV, Letter, Merge)</p>
+<p>• Speed test: 30 min me complete document banana</p>
+<p>• Tips: Ctrl+Z (Undo), Ctrl+Y (Redo), Ctrl+A (Select All)</p>
+<p>• 🤖 ChatGPT se practice: "Mujhe ek bijli ka bill template do"</p>
+</div>
+</div>
+</div>
+
+<!-- ===== MONTH 2: EXCEL ===== -->
+<div class="mb-6">
+<h3 class="text-lg font-bold text-green-800 bg-green-100 p-3 rounded cursor-pointer" onclick="tog(this)">📗 Month 2: MS Excel Complete (Day 31-60) ▼</h3>
+<div class="mt-2 space-y-2 text-sm">
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 31-33: Excel Basics</strong>
+<p>• Cell, Row, Column samajhna (A1, B2, etc.)</p>
+<p>• Data type karna (Numbers, Text, Dates)</p>
+<p>• Cell formatting (Font, Color, Borders)</p>
+<p>• Column width / Row height adjust karna</p>
+<p>• Multiple sheets use karna (Sheet1, Sheet2)</p>
+</div>
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 34-36: Basic Formulas</strong>
+<p>• SUM = total nikalna (=SUM(A1:A10))</p>
+<p>• AVERAGE = average nikalna (=AVERAGE(A1:A10))</p>
+<p>• COUNT = entries count karna</p>
+<p>• MAX/MIN = sabse bada/chhota number</p>
+<p>• Simple math: +, -, *, / use karna</p>
+</div>
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 37-39: Advanced Formulas</strong>
+<p>• IF function: =IF(A1>50,"Pass","Fail")</p>
+<p>• VLOOKUP: Data dhundhna dusri table se</p>
+<p>• CONCATENATE: Text jodna</p>
+<p>• DATE functions: TODAY(), NOW()</p>
+</div>
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 40-42: Data Management</strong>
+<p>• Sort (A-Z, Z-A, by value)</p>
+<p>• Filter (sirf specific data dikhao)</p>
+<p>• Conditional Formatting (red/green highlights)</p>
+<p>• Data Validation (dropdown lists banana)</p>
+</div>
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 43-46: Charts & Graphs</strong>
+<p>• Column Chart, Bar Chart, Line Chart banana</p>
+<p>• Pie Chart (percentage dikhane ke liye)</p>
+<p>• Chart title, labels, legend customize karna</p>
+<p>• Chart ko Word/PowerPoint me paste karna</p>
+</div>
+
+<div class="bg-green-50 p-3 rounded border-l-4 border-green-500">
+<strong>📅 Day 47-49: Pivot Tables</strong>
+<p>• Pivot Table kya hai (data summarize karna)</p>
+<p>• Pivot Table banana (Insert → Pivot Table)</p>
+<p>• Rows, Columns, Values, Filters set karna</p>
+<p>• Pivot Chart banana</p>
+</div>
+
+<div class="bg-yellow-50 p-3 rounded border-l-4 border-yellow-500">
+<strong>📅 Day 50-52: 💰 Salary Sheet Banana</strong>
+<p>• Columns: Name, Basic, Allowance, Deduction, Net Pay</p>
+<p>• Formula: Net = Basic + Allowance - Deduction</p>
+<p>• Grand Total neeche (SUM formula)</p>
+<p>• Print-ready format banana</p>
+</div>
+
+<div class="bg-yellow-50 p-3 rounded border-l-4 border-yellow-500">
+<strong>📅 Day 53-55: 📅 Attendance Sheet Excel</strong>
+<p>• Auto dates generate karna (1-31)</p>
+<p>• COUNTIF se total Present/Absent count</p>
+<p>• Conditional formatting: Green=Present, Red=Absent</p>
+<p>• Monthly summary chart banana</p>
+</div>
+
+<div class="bg-yellow-50 p-3 rounded border-l-4 border-yellow-500">
+<strong>📅 Day 56-58: Financial Calculations</strong>
+<p>• Simple/Compound Interest calculate karna</p>
+<p>• Loan EMI calculate karna (PMT function)</p>
+<p>• Budget sheet banana (Income vs Expense)</p>
+<p>• 🤖 ChatGPT: "Excel me loan EMI formula bata do"</p>
+</div>
+
+<div class="bg-gray-100 p-3 rounded border-l-4 border-gray-500">
+<strong>📅 Day 59-60: Revision & Practice</strong>
+<p>• Complete salary sheet banana (test)</p>
+<p>• Pivot table + chart banana (test)</p>
+<p>• Shortcut practice: Ctrl+Home, Ctrl+End, Ctrl+Arrow</p>
+</div>
+</div>
+</div>
+
+<!-- ===== MONTH 3: PPT + INPAGE + AI ===== -->
+<div class="mb-6">
+<h3 class="text-lg font-bold text-purple-800 bg-purple-100 p-3 rounded cursor-pointer" onclick="tog(this)">📙 Month 3: PowerPoint + InPage + AI (Day 61-90) ▼</h3>
+<div class="mt-2 space-y-2 text-sm">
+
+<div class="bg-purple-50 p-3 rounded border-l-4 border-purple-500">
+<strong>📅 Day 61-63: PowerPoint Basics</strong>
+<p>• PPT kholna, Slide layouts samajhna</p>
+<p>• Text add karna, Font formatting</p>
+<p>• Design themes apply karna</p>
+<p>• New slides add karna (Ctrl+M)</p>
+</div>
+
+<div class="bg-purple-50 p-3 rounded border-l-4 border-purple-500">
+<strong>📅 Day 64-66: Images & Media</strong>
+<p>• Pictures insert karna, resize & crop</p>
+<p>• Video insert karna (YouTube link bhi)</p>
+<p>• Audio add karna (Background music)</p>
+<p>• Shapes, Icons, SmartArt use karna</p>
+</div>
+
+<div class="bg-purple-50 p-3 rounded border-l-4 border-purple-500">
+<strong>📅 Day 67-69: Animations & Transitions</strong>
+<p>• Slide transitions (Fade, Push, Wipe)</p>
+<p>• Object animations (Appear, Fly In, Zoom)</p>
+<p>• Animation timing set karna</p>
+<p>• Presentation F5 se chalaana, ESC se band</p>
+</div>
+
+<div class="bg-purple-50 p-3 rounded border-l-4 border-purple-500">
+<strong>📅 Day 70-72: Professional Presentations</strong>
+<p>• Business presentation banana (10 slides)</p>
+<p>• Charts insert karna (Excel se link)</p>
+<p>• Master slides customize karna</p>
+<p>• PDF/Video me export karna</p>
+</div>
+
+<div class="bg-purple-50 p-3 rounded border-l-4 border-purple-500">
+<strong>📅 Day 73-75: PowerPoint Projects</strong>
+<p>• School/College project presentation</p>
+<p>• Company profile presentation</p>
+<p>• Portfolio/Resume presentation style</p>
+</div>
+
+<div class="bg-orange-50 p-3 rounded border-l-4 border-orange-500">
+<strong>📅 Day 76-78: 📖 InPage Urdu Basics</strong>
+<p>• InPage download & install karna</p>
+<p>• Interface samajhna (Urdu workspace)</p>
+<p>• Urdu typing practice (Nastaleeq font)</p>
+<p>• Page setup (A4, margins)</p>
+</div>
+
+<div class="bg-orange-50 p-3 rounded border-l-4 border-orange-500">
+<strong>📅 Day 79-81: InPage Advanced</strong>
+<p>• Columns banana (newspaper style)</p>
+<p>• Tables banana (InPage me)</p>
+<p>• Images insert karna</p>
+<p>• Wedding card design</p>
+<p>• Visiting card design</p>
+</div>
+
+<div class="bg-orange-50 p-3 rounded border-l-4 border-orange-500">
+<strong>📅 Day 82-84: InPage Projects</strong>
+<p>• Newspaper front page design</p>
+<p>• Book/Magazine page layout</p>
+<p>• Certificate design (Urdu)</p>
+<p>• Pamphlet/Brochure design</p>
+</div>
+
+<div class="bg-violet-50 p-3 rounded border-l-4 border-violet-500">
+<strong>📅 Day 85-87: 🤖 AI Tools Seekhna</strong>
+<p>• ChatGPT: Letter likhwao, Bill template lo, CV banwao</p>
+<p>• Gemini: Urdu me sawaal karo (Mic se bhi)</p>
+<p>• Copilot: Excel formula samjho, PPT ideas lo</p>
+<p>• AI se software banana: "Mujhe attendance sheet ka code do"</p>
+<p>• AI se picture banana: Copilot → "Draw a logo for my company"</p>
+<p>• AI se course offline: ChatGPT → "MS Word ka full course do" → Copy → Word me paste → PDF save</p>
+</div>
+
+<div class="bg-violet-50 p-3 rounded border-l-4 border-violet-500">
+<strong>📅 Day 88-89: 🤖 AI Advanced Use</strong>
+<p>• ChatGPT se koi bhi sawaal pucho (type ya voice)</p>
+<p>• AI se document edit karwao</p>
+<p>• AI se presentation content generate karo</p>
+<p>• Claude AI se PDF analyze karwao</p>
+<p>• DeepSeek se research karo</p>
+</div>
+
+<div class="bg-gray-100 p-3 rounded border-l-4 border-gray-500">
+<strong>📅 Day 90: 🎯 Final Project & Certificate</strong>
+<p>• Complete project banana: Bill + CV + Presentation + InPage design</p>
+<p>• Sab ka PDF banana aur ek folder me save karna</p>
+<p>• Certificate of completion banana (Word me)</p>
+<p>• 🎉 Course Complete! Ab freelance karo!</p>
+</div>
+</div>
+</div>
+
+<!-- Daily Tips (Shareable) -->
+<div class="mb-4">
+<h3 class="text-lg font-bold text-rose-800 bg-rose-100 p-3 rounded cursor-pointer" onclick="tog(this)">💡 Daily Tips & Tricks (Share karo!) ▼</h3>
+<div class="mt-2" id="tipsContainer">
+<div class="grid md:grid-cols-2 gap-2" id="tipsGrid"></div>
+<button onclick="loadMoreTips()" class="mt-3 bg-rose-600 text-white px-4 py-2 rounded font-bold text-sm w-full">🔄 Naye Tips Load Karo</button>
+</div>
+</div>
+
+<!-- Videos -->
+<h3 class="font-bold mb-2">📹 Course Videos</h3>
+<div class="grid md:grid-cols-3 gap-3">
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">📝 MS Word Full</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/5jAgNWO-e_g" allowfullscreen></iframe></div><a href="https://www.youtube.com/watch?v=5jAgNWO-e_g" target="_blank" class="block bg-red-600 text-white text-center py-1 rounded text-xs">📺 YouTube</a></div>
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">📊 MS Excel Full</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/ezeM41vMXDY" allowfullscreen></iframe></div><a href="https://www.youtube.com/watch?v=ezeM41vMXDY" target="_blank" class="block bg-red-600 text-white text-center py-1 rounded text-xs">📺 YouTube</a></div>
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">📽️ PowerPoint Full</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/ovvf77HTsQo" allowfullscreen></iframe></div><a href="https://www.youtube.com/watch?v=ovvf77HTsQo" target="_blank" class="block bg-red-600 text-white text-center py-1 rounded text-xs">📺 YouTube</a></div>
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">📖 InPage Urdu</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/fL4w6ZJZnZk" allowfullscreen></iframe></div><a href="https://www.youtube.com/watch?v=fL4w6ZJZnZk" target="_blank" class="block bg-red-600 text-white text-center py-1 rounded text-xs">📺 YouTube</a></div>
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">📄 PPT Learn Full</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/WdW2hfJjCUo" allowfullscreen></iframe></div><a href="https://www.youtube.com/watch?v=WdW2hfJjCUo" target="_blank" class="block bg-red-600 text-white text-center py-1 rounded text-xs">📺 YouTube</a></div>
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">⌨️ Word Beginner</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/8eg_5U7rBjU" allowfullscreen></iframe></div><a href="https://www.youtube.com/watch?v=8eg_5U7rBjU" target="_blank" class="block bg-red-600 text-white text-center py-1 rounded text-xs">📺 YouTube</a></div>
+</div>
+
+</div></div>
+</section>
+
+<!-- ============ AI TOOLS + MIC ============ -->
+<section id="sec-ai">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-violet-700 cursor-pointer" onclick="tog(this)">🤖 AI Complete Guide – 7 Models + Software Banana + CV + Prompts ▼</h2>
+<div class="mt-4">
+
+<!-- Mic Voice -->
+<div class="bg-gradient-to-r from-violet-600 to-purple-600 text-white p-4 rounded-lg mb-4">
+<h3 class="font-bold mb-2">🎤 Voice Input – Bolkar Likho</h3>
+<div class="flex gap-2 items-center mb-2 flex-wrap">
+<button onclick="startMic()" id="micBtn" class="bg-white text-violet-600 px-4 py-2 rounded-full font-bold">🎤 Mic Start</button>
+<button onclick="stopMic()" class="bg-red-500 px-3 py-2 rounded-full font-bold">⏹ Stop</button>
+<span id="micStatus" class="text-xs">Mic click → Urdu/Hindi bolo</span>
+</div>
+<textarea id="voiceText" rows="2" class="w-full p-2 rounded text-gray-800 text-sm" placeholder="Mic start karo, bolo, yahan likhega..."></textarea>
+<div class="flex gap-1 mt-2 flex-wrap">
+<button onclick="copyVoice()" class="bg-white/20 px-2 py-1 rounded text-xs">📋Copy</button>
+<button onclick="sendAI('https://gemini.google.com/')" class="bg-white/20 px-2 py-1 rounded text-xs">→Gemini</button>
+<button onclick="sendAI('https://chat.openai.com/')" class="bg-white/20 px-2 py-1 rounded text-xs">→ChatGPT</button>
+<button onclick="sendAI('https://claude.ai/')" class="bg-white/20 px-2 py-1 rounded text-xs">→Claude</button>
+<button onclick="sendAI('https://copilot.microsoft.com/')" class="bg-white/20 px-2 py-1 rounded text-xs">→Copilot</button>
+</div></div>
+
+<!-- 7 AI Models -->
+<h3 class="font-bold mb-2">🆓 7 Free AI Models</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4">
+<a href="https://gemini.google.com/" target="_blank" class="bg-blue-50 p-2 rounded text-center hover:bg-blue-100 border border-blue-200"><span class="text-xl">✨</span><div class="font-bold text-xs">Gemini</div><div class="text-[10px]">Voice+Free</div></a>
+<a href="https://chat.openai.com/" target="_blank" class="bg-green-50 p-2 rounded text-center hover:bg-green-100 border border-green-200"><span class="text-xl">💬</span><div class="font-bold text-xs">ChatGPT</div><div class="text-[10px]">GPT-4</div></a>
+<a href="https://claude.ai/" target="_blank" class="bg-orange-50 p-2 rounded text-center hover:bg-orange-100 border border-orange-200"><span class="text-xl">🧠</span><div class="font-bold text-xs">Claude</div><div class="text-[10px]">Docs</div></a>
+<a href="https://copilot.microsoft.com/" target="_blank" class="bg-purple-50 p-2 rounded text-center hover:bg-purple-100 border border-purple-200"><span class="text-xl">🪟</span><div class="font-bold text-xs">Copilot</div><div class="text-[10px]">Images</div></a>
+<a href="https://chat.deepseek.com/" target="_blank" class="bg-indigo-50 p-2 rounded text-center hover:bg-indigo-100 border border-indigo-200"><span class="text-xl">🐋</span><div class="font-bold text-xs">DeepSeek</div><div class="text-[10px]">Research</div></a>
+<a href="https://chat.mistral.ai/" target="_blank" class="bg-red-50 p-2 rounded text-center hover:bg-red-100 border border-red-200"><span class="text-xl">🌊</span><div class="font-bold text-xs">Mistral</div><div class="text-[10px]">Code</div></a>
+<a href="https://www.perplexity.ai/" target="_blank" class="bg-teal-50 p-2 rounded text-center hover:bg-teal-100 border border-teal-200"><span class="text-xl">🔎</span><div class="font-bold text-xs">Perplexity</div><div class="text-[10px]">Search</div></a>
+</div>
+
+<!-- COMPLETE AI GUIDE -->
+<div class="space-y-3">
+
+<!-- 1. Software Banana -->
+<div class="bg-blue-50 p-4 rounded border-l-4 border-blue-500">
+<h3 class="font-bold text-blue-800 cursor-pointer" onclick="tog(this)">💻 AI se Software Kaise Banayein (Step by Step) ▼</h3>
+<div class="mt-2 text-sm space-y-2">
+<p><strong>Step 1:</strong> ChatGPT ya Claude kholo</p>
+<p><strong>Step 2:</strong> Ye prompt likho:</p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+<strong>📋 Copy karo ye prompt:</strong><br>
+"Mujhe ek <span class="text-blue-600">[attendance management system]</span> banana hai HTML, CSS aur JavaScript me. Ek single index.html file me poora code do. Features: student name, date, present/absent mark, total count, print button. Design modern aur colorful ho."
+</div>
+<p><strong>Step 3:</strong> AI code dega → Copy karo</p>
+<p><strong>Step 4:</strong> Notepad kholo → Paste karo → Save As → "app.html"</p>
+<p><strong>Step 5:</strong> File par double-click → Browser me khulega → Software ready!</p>
+
+<p class="mt-3"><strong>🔧 Agar kuch missing hai ya error hai:</strong></p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+<strong>📋 Ye prompt do AI ko:</strong><br>
+"Is code me ye error aa raha hai: <span class="text-red-600">[error message yahan paste karo]</span>. Isko fix karo aur poora updated code do."
+</div>
+<p>Ya ye bolo:</p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+"Is software me ye feature missing hai: <span class="text-red-600">[print button nahi kaam kar raha]</span>. Isko add karo aur poora code dubara do."
+</div>
+
+<p class="mt-3"><strong>📦 Software Ideas (AI se banwao):</strong></p>
+<ul class="list-disc list-inside text-xs space-y-1 ml-2">
+<li>"Mujhe ek invoice/bill generator banana hai"</li>
+<li>"Mujhe student attendance system chahiye"</li>
+<li>"Ek calculator banao scientific functions ke sath"</li>
+<li>"Salary sheet generator banao Excel style"</li>
+<li>"Todo list app banao with save feature"</li>
+<li>"Quiz app banao 10 sawaalon ka"</li>
+</ul>
+</div></div>
+
+<!-- 2. CV Banana -->
+<div class="bg-green-50 p-4 rounded border-l-4 border-green-500">
+<h3 class="font-bold text-green-800 cursor-pointer" onclick="tog(this)">📄 AI se CV/Resume Kaise Banayein ▼</h3>
+<div class="mt-2 text-sm space-y-2">
+<p><strong>Method 1: ChatGPT se:</strong></p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+<strong>📋 Ye prompt do:</strong><br>
+"Mera naam <span class="text-blue-600">[Ahmed Khan]</span> hai. Meri qualification <span class="text-blue-600">[BA, Computer Diploma]</span> hai. Experience: <span class="text-blue-600">[2 saal office work]</span>. Skills: <span class="text-blue-600">[MS Office, Typing, Data Entry]</span>. Mujhe ek professional CV banao Word format me, design acha ho, 1 page ka."
+</div>
+
+<p><strong>Method 2: AI se HTML CV:</strong></p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+"Mujhe ek modern professional CV/resume banana hai HTML me. Mera data: Name: Ahmed, Phone: 03001234567, Email: ahmed@gmail.com, Skills: Word, Excel, PowerPoint. Design colorful ho, photo ki jagah ho, print karke use kar sakun."
+</div>
+
+<p><strong>Method 3: Copilot se CV Photo + Design:</strong></p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+Copilot.microsoft.com kholo → "Create a professional CV template with modern design, blue theme, photo placeholder" → Image generate hogi → Reference ke liye use karo
+</div>
+</div></div>
+
+<!-- 3. Prompts Guide -->
+<div class="bg-purple-50 p-4 rounded border-l-4 border-purple-500">
+<h3 class="font-bold text-purple-800 cursor-pointer" onclick="tog(this)">✍️ AI ko Prompt Kaise Likhein (Perfect Jawab Pao) ▼</h3>
+<div class="mt-2 text-sm space-y-2">
+<p><strong>🎯 Prompt Formula:</strong></p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+<strong>Role + Task + Details + Format</strong><br><br>
+Example: "Tum ek <span class="text-blue-600">[expert teacher]</span> ho. Mujhe <span class="text-blue-600">[MS Excel ke formulas]</span> sikhhao. <span class="text-blue-600">[SUM, IF, VLOOKUP explain karo examples ke sath]</span>. <span class="text-blue-600">[Urdu me, bullet points me]</span> batao."
+</div>
+
+<p><strong>📋 Ready-Made Prompts (Copy karo):</strong></p>
+<div class="space-y-2">
+<div class="bg-white p-2 rounded border text-xs flex justify-between items-start"><div><strong>Bill Template:</strong> "Mujhe bijli ka bill template banao Word me, table format, company name, units, rate, total amount ke columns hon"</div><button onclick="copyText(this.parentElement.querySelector('strong').nextSibling.textContent.trim())" class="bg-blue-500 text-white px-2 py-1 rounded text-[10px] ml-2 whitespace-nowrap">📋Copy</button></div>
+<div class="bg-white p-2 rounded border text-xs flex justify-between items-start"><div><strong>Letter:</strong> "Mujhe office ke liye ek formal leave application likho Urdu me, 3 din ki chutti ke liye"</div><button onclick="copyText(this.parentElement.querySelector('strong').nextSibling.textContent.trim())" class="bg-blue-500 text-white px-2 py-1 rounded text-[10px] ml-2 whitespace-nowrap">📋Copy</button></div>
+<div class="bg-white p-2 rounded border text-xs flex justify-between items-start"><div><strong>Software:</strong> "Mujhe ek student result management system banana hai HTML me, marks dalo, grade auto nikle, print ho sake"</div><button onclick="copyText(this.parentElement.querySelector('strong').nextSibling.textContent.trim())" class="bg-blue-500 text-white px-2 py-1 rounded text-[10px] ml-2 whitespace-nowrap">📋Copy</button></div>
+<div class="bg-white p-2 rounded border text-xs flex justify-between items-start"><div><strong>Excel Formula:</strong> "MS Excel me salary sheet ka formula batao: Basic + Allowance - Deduction = Net Pay, VLOOKUP se employee data uthao"</div><button onclick="copyText(this.parentElement.querySelector('strong').nextSibling.textContent.trim())" class="bg-blue-500 text-white px-2 py-1 rounded text-[10px] ml-2 whitespace-nowrap">📋Copy</button></div>
+<div class="bg-white p-2 rounded border text-xs flex justify-between items-start"><div><strong>Image:</strong> "Meri shop ka logo banao, naam 'Ahmed Electronics', blue aur gold color, modern style"</div><button onclick="copyText(this.parentElement.querySelector('strong').nextSibling.textContent.trim())" class="bg-blue-500 text-white px-2 py-1 rounded text-[10px] ml-2 whitespace-nowrap">📋Copy</button></div>
+</div>
+</div></div>
+
+<!-- 4. Reply kaise karein -->
+<div class="bg-orange-50 p-4 rounded border-l-4 border-orange-500">
+<h3 class="font-bold text-orange-800 cursor-pointer" onclick="tog(this)">💬 AI se Baat Kaise Karein (Reply Guide) ▼</h3>
+<div class="mt-2 text-sm space-y-2">
+<p><strong>🗣️ Conversation Flow:</strong></p>
+<div class="bg-white p-3 rounded border text-xs space-y-2">
+<p><strong>Aap:</strong> "Mujhe ek website banana hai apni shop ke liye"</p>
+<p><strong>AI:</strong> (Code dega)</p>
+<p><strong>Aap:</strong> "Isme contact form add karo"</p>
+<p><strong>AI:</strong> (Updated code dega)</p>
+<p><strong>Aap:</strong> "Form submit karne par WhatsApp message jaaye"</p>
+<p><strong>AI:</strong> (WhatsApp integration add karega)</p>
+<p><strong>Aap:</strong> "Color scheme green aur white rakho"</p>
+<p><strong>AI:</strong> (Colors change karega)</p>
+</div>
+
+<p class="mt-2"><strong>💡 Key Rules:</strong></p>
+<ul class="list-disc list-inside text-xs space-y-1 ml-2">
+<li><strong>Specific raho:</strong> "Website banao" ❌ → "Shop ki website banao jisme products, prices, contact ho" ✅</li>
+<li><strong>Ek ek karke bolo:</strong> Pehle basic banwao, phir features add karwao</li>
+<li><strong>Error batao:</strong> "Ye error aa raha hai: [paste]" → AI fix karega</li>
+<li><strong>Naya topic:</strong> "Naya topic: Ab mujhe Excel ke baare me batao" → AI context samjhega</li>
+<li><strong>Urdu me bolo:</strong> Sab AI Urdu samajhte hain, Urdu me likho ya bolo</li>
+</ul>
+</div></div>
+
+<!-- 5. Missing Code Fix -->
+<div class="bg-red-50 p-4 rounded border-l-4 border-red-500">
+<h3 class="font-bold text-red-800 cursor-pointer" onclick="tog(this)">🔧 Code me Error/Missing Fix Kaise Karein ▼</h3>
+<div class="mt-2 text-sm space-y-2">
+<p><strong>Error Types aur Fix:</strong></p>
+
+<div class="bg-white p-2 rounded border text-xs mb-2">
+<strong>❌ Problem:</strong> Button click karne par kuch nahi hota<br>
+<strong>📋 AI ko bolo:</strong> "Is code me button click par kuch nahi ho raha. Ye raha code: [paste]. Fix karo aur batao kya ghalti thi."
+</div>
+
+<div class="bg-white p-2 rounded border text-xs mb-2">
+<strong>❌ Problem:</strong> Page blank/white dikh raha hai<br>
+<strong>📋 AI ko bolo:</strong> "Ye HTML file khali page dikha rahi hai. Code check karo, error fix karo: [paste code]"
+</div>
+
+<div class="bg-white p-2 rounded border text-xs mb-2">
+<strong>❌ Problem:</strong> Design bigda hua hai<br>
+<strong>📋 AI ko bolo:</strong> "Is page ka design theek nahi lag raha, buttons overlap ho rahe. Fix karo: [paste]"
+</div>
+
+<div class="bg-white p-2 rounded border text-xs mb-2">
+<strong>❌ Problem:</strong> Feature missing hai<br>
+<strong>📋 AI ko bolo:</strong> "Is software me print ka button nahi hai. Add karo. Ye raha current code: [paste]"
+</div>
+
+<p><strong>🛠️ Debugging Steps:</strong></p>
+<ol class="list-decimal list-inside text-xs space-y-1 ml-2">
+<li>Browser me F12 key dabao → Console tab kholo → Red errors dekho</li>
+<li>Error message copy karo</li>
+<li>ChatGPT/Claude me paste karo: "Ye error fix karo: [error]"</li>
+<li>AI updated code dega → Replace karo → Refresh karo</li>
+<li>Sahi ho jayega! ✅</li>
+</ol>
+</div></div>
+
+<!-- 6. Har AI ka Best Use -->
+<div class="bg-teal-50 p-4 rounded border-l-4 border-teal-500">
+<h3 class="font-bold text-teal-800 cursor-pointer" onclick="tog(this)">🎯 Kaun Sa AI Kab Use Karein ▼</h3>
+<div class="mt-2 text-sm">
+<div class="overflow-x-auto">
+<table class="w-full text-xs border-collapse">
+<tr class="bg-teal-100"><th class="p-2 text-left border">Kaam</th><th class="p-2 text-left border">Best AI</th><th class="p-2 text-left border">Kaise</th></tr>
+<tr><td class="p-2 border">📝 Letter/Application likhna</td><td class="p-2 border">ChatGPT</td><td class="p-2 border">"Mujhe leave application likho Urdu me"</td></tr>
+<tr class="bg-gray-50"><td class="p-2 border">💻 Software/Website banana</td><td class="p-2 border">Claude / ChatGPT</td><td class="p-2 border">"Ek billing system banao HTML me"</td></tr>
+<tr><td class="p-2 border">🖼️ Picture/Logo banana</td><td class="p-2 border">Copilot</td><td class="p-2 border">"Draw a logo for Ahmed Store"</td></tr>
+<tr class="bg-gray-50"><td class="p-2 border">🔍 Research karna</td><td class="p-2 border">Perplexity / DeepSeek</td><td class="p-2 border">"Pakistan me IT jobs ka scope batao"</td></tr>
+<tr><td class="p-2 border">📊 Excel formula samajhna</td><td class="p-2 border">Gemini / ChatGPT</td><td class="p-2 border">"VLOOKUP explain karo example ke sath"</td></tr>
+<tr class="bg-gray-50"><td class="p-2 border">📄 PDF analyze karna</td><td class="p-2 border">Claude</td><td class="p-2 border">PDF upload karo → "Summarize karo Urdu me"</td></tr>
+<tr><td class="p-2 border">🎤 Voice se baat karna</td><td class="p-2 border">Gemini (Web) / ChatGPT (App)</td><td class="p-2 border">Mic icon click → Urdu bolo</td></tr>
+<tr class="bg-gray-50"><td class="p-2 border">💻 Code debug karna</td><td class="p-2 border">Claude / Mistral</td><td class="p-2 border">"Is code me error hai: [paste] fix karo"</td></tr>
+</table>
+</div>
+</div></div>
+
+<!-- 7. Offline Course AI se -->
+<div class="bg-indigo-50 p-4 rounded border-l-4 border-indigo-500">
+<h3 class="font-bold text-indigo-800 cursor-pointer" onclick="tog(this)">📥 AI se Offline Course/PDF Kaise Lein ▼</h3>
+<div class="mt-2 text-sm space-y-2">
+<p><strong>Step 1:</strong> ChatGPT kholo</p>
+<p><strong>Step 2:</strong> Ye bolo:</p>
+<div class="bg-white p-3 rounded border text-xs my-2">
+"Mujhe MS Word ka complete course chahiye A to Z. Har topic detail me explain karo screenshots ke description ke sath. 30 chapters me divide karo. Urdu me likho."
+</div>
+<p><strong>Step 3:</strong> AI poora course likh dega</p>
+<p><strong>Step 4:</strong> Ctrl+A (select all) → Ctrl+C (copy)</p>
+<p><strong>Step 5:</strong> MS Word kholo → Ctrl+V (paste)</p>
+<p><strong>Step 6:</strong> File → Save As → PDF format select → Save</p>
+<p><strong>✅ Bas! PDF book ready hai offline padhne ke liye!</strong></p>
+
+<p class="mt-2"><strong>📚 Ye courses banwao:</strong></p>
+<ul class="list-disc list-inside text-xs space-y-1 ml-2">
+<li>"MS Excel ka complete course Urdu me, formulas ke examples ke sath"</li>
+<li>"PowerPoint presentation banana seekho, 20 chapters me"</li>
+<li>"InPage Urdu ka full course, newspaper design tak"</li>
+<li>"ChatGPT ko use karna seekho, 15 projects ke sath"</li>
+<li>"Graphic design ka course Canva aur GIMP ke sath"</li>
+</ul>
+</div></div>
+
+</div>
+</div></div>
+</section>
+
+<!-- ============ PDF TOOLS (Powerful) ============ -->
+<section id="sec-pdf">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-amber-700 cursor-pointer" onclick="tog(this)">📄 PDF Tools – Edit, Convert, Translate, Extract ▼</h2>
+<div class="mt-4">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+<a href="https://www.ilovepdf.com/word_to_pdf" target="_blank" class="dl bg-amber-500 text-white p-3 rounded text-center text-sm font-bold">📝 Word → PDF</a>
+<a href="https://www.ilovepdf.com/pdf_to_word" target="_blank" class="dl bg-blue-500 text-white p-3 rounded text-center text-sm font-bold">📋 PDF → Word</a>
+<a href="https://www.ilovepdf.com/pdf_to_excel" target="_blank" class="dl bg-green-500 text-white p-3 rounded text-center text-sm font-bold">📊 PDF → Excel</a>
+<a href="https://www.ilovepdf.com/pdf_to_powerpoint" target="_blank" class="dl bg-orange-500 text-white p-3 rounded text-center text-sm font-bold">📽️ PDF → PPT</a>
+<a href="https://www.ilovepdf.com/jpg_to_pdf" target="_blank" class="dl bg-pink-500 text-white p-3 rounded text-center text-sm font-bold">🖼️ Image → PDF</a>
+<a href="https://www.ilovepdf.com/pdf_to_jpg" target="_blank" class="dl bg-purple-500 text-white p-3 rounded text-center text-sm font-bold">📸 PDF → Images</a>
+<a href="https://www.ilovepdf.com/merge_pdf" target="_blank" class="dl bg-cyan-500 text-white p-3 rounded text-center text-sm font-bold">🔗 Merge PDFs</a>
+<a href="https://www.ilovepdf.com/split_pdf" target="_blank" class="dl bg-red-500 text-white p-3 rounded text-center text-sm font-bold">✂️ Split PDF</a>
+<a href="https://www.ilovepdf.com/compress_pdf" target="_blank" class="dl bg-teal-500 text-white p-3 rounded text-center text-sm font-bold">🗜️ Compress PDF</a>
+<a href="https://www.ilovepdf.com/edit-pdf" target="_blank" class="dl bg-indigo-500 text-white p-3 rounded text-center text-sm font-bold">✏️ Edit PDF</a>
+<a href="https://translate.google.com/?op=docs" target="_blank" class="dl bg-blue-700 text-white p-3 rounded text-center text-sm font-bold">🌍 PDF English→Urdu</a>
+<a href="https://www.onlinedoctranslator.com/" target="_blank" class="dl bg-green-700 text-white p-3 rounded text-center text-sm font-bold">🌐 Full Doc Translate</a>
+<a href="https://ocr.space/" target="_blank" class="dl bg-violet-500 text-white p-3 rounded text-center text-sm font-bold">🔍 OCR Photo→Text</a>
+<a href="https://www.ilovepdf.com/pdf_to_text" target="_blank" class="dl bg-gray-600 text-white p-3 rounded text-center text-sm font-bold">📋 Extract Text</a>
+<a href="https://www.ilovepdf.com/sign-pdf" target="_blank" class="dl bg-rose-500 text-white p-3 rounded text-center text-sm font-bold">✍️ Sign PDF</a>
+<a href="https://www.sejda.com/pdf-editor" target="_blank" class="dl bg-amber-700 text-white p-3 rounded text-center text-sm font-bold">📝 Sejda Editor</a>
+</div>
+<div class="mt-3 bg-amber-50 p-3 rounded text-xs">
+<strong>💡 PDF Tips (Urdu):</strong>
+PDF ki picture change karna hai? → "✏️ Edit PDF" use karo |
+English PDF ko Urdu me? → "🌍 PDF English→Urdu" click karo |
+Do PDFs jodni hain? → "🔗 Merge PDFs" |
+PDF se text nikalna? → "📋 Extract Text" ya "🔍 OCR Photo→Text" |
+PDF se Excel banana? → "📊 PDF → Excel"
+</div>
+</div></div>
+</section>
+
+<!-- ============ CAPCUT ============ -->
+<section id="sec-capcut">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-pink-700 cursor-pointer" onclick="tog(this)">🎬 CapCut Video Editing ▼</h2>
+<div class="mt-4">
+<div class="grid md:grid-cols-3 gap-2 mb-4">
+<a href="https://www.capcut.com/download" target="_blank" class="dl bg-pink-500 text-white p-3 rounded text-center font-bold">💻 PC Download</a>
+<a href="https://play.google.com/store/apps/details?id=com.lemon.lvoverseas" target="_blank" class="dl bg-green-500 text-white p-3 rounded text-center font-bold">📱 Android</a>
+<a href="https://apps.apple.com/app/capcut-video-editor/id1500855883" target="_blank" class="dl bg-blue-500 text-white p-3 rounded text-center font-bold">🍎 iPhone</a>
+</div>
+<div class="grid md:grid-cols-3 gap-3">
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">🎯 CapCut Full Course</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/QPoiJhAkeRo" allowfullscreen></iframe></div><div class="flex gap-1"><a href="https://www.youtube.com/watch?v=QPoiJhAkeRo" target="_blank" class="flex-1 bg-red-600 text-white text-center py-1 rounded text-xs">📺</a><button onclick="dlVid('QPoiJhAkeRo')" class="flex-1 bg-green-600 text-white py-1 rounded text-xs">⬇️</button></div></div>
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">⚡ Pro Editing</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/udOM7O2QnSk" allowfullscreen></iframe></div><div class="flex gap-1"><a href="https://www.youtube.com/watch?v=udOM7O2QnSk" target="_blank" class="flex-1 bg-red-600 text-white text-center py-1 rounded text-xs">📺</a><button onclick="dlVid('udOM7O2QnSk')" class="flex-1 bg-green-600 text-white py-1 rounded text-xs">⬇️</button></div></div>
+<div class="bg-gray-50 p-3 rounded"><h4 class="font-bold text-xs mb-2">🔥 Presentation Tips</h4><div class="vc mb-2"><iframe src="https://www.youtube.com/embed/cYETMV-j6EA" allowfullscreen></iframe></div><div class="flex gap-1"><a href="https://www.youtube.com/watch?v=cYETMV-j6EA" target="_blank" class="flex-1 bg-red-600 text-white text-center py-1 rounded text-xs">📺</a><button onclick="dlVid('cYETMV-j6EA')" class="flex-1 bg-green-600 text-white py-1 rounded text-xs">⬇️</button></div></div>
+</div>
+</div></div>
+</section>
+
+<!-- ============ YOUTUBE AUTOMATION ============ -->
+<section id="sec-yt">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-red-700 cursor-pointer" onclick="tog(this)">📹 YouTube Automation – A to Z Guide ▼</h2>
+<div class="mt-4">
+<div class="bg-red-50 p-3 rounded mb-4 text-sm">
+<strong>📋 YouTube Automation Steps (Urdu):</strong><br>
+1️⃣ Niche select karo (topic) → 2️⃣ ChatGPT se script likho → 3️⃣ ElevenLabs se voice banao → 4️⃣ Pexels se free video lo → 5️⃣ CapCut me edit karo → 6️⃣ Canva se thumbnail banao → 7️⃣ YouTube par upload karo → 8️⃣ VidIQ se SEO karo → 9️⃣ Har din 1 video upload → 🔟 Monetize karo!
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-2">
+<a href="https://chat.openai.com" target="_blank" class="bg-blue-50 p-2 rounded text-center hover:bg-blue-100 border"><div class="font-bold text-xs">📝 Script Writing</div><div class="text-[10px]">ChatGPT / Gemini</div></a>
+<a href="https://elevenlabs.io/" target="_blank" class="bg-green-50 p-2 rounded text-center hover:bg-green-100 border"><div class="font-bold text-xs">🎙️ AI Voice Over</div><div class="text-[10px]">ElevenLabs Free</div></a>
+<a href="https://www.pexels.com/videos/" target="_blank" class="bg-orange-50 p-2 rounded text-center hover:bg-orange-100 border"><div class="font-bold text-xs">🎬 Free Stock Video</div><div class="text-[10px]">Pexels / Pixabay</div></a>
+<a href="https://www.canva.com/" target="_blank" class="bg-pink-50 p-2 rounded text-center hover:bg-pink-100 border"><div class="font-bold text-xs">🖼️ Thumbnail</div><div class="text-[10px]">Canva Free</div></a>
+<a href="https://vidiq.com/" target="_blank" class="bg-purple-50 p-2 rounded text-center hover:bg-purple-100 border"><div class="font-bold text-xs">📊 SEO Tool</div><div class="text-[10px]">VidIQ / TubeBuddy</div></a>
+<a href="https://www.capcut.com/" target="_blank" class="bg-red-50 p-2 rounded text-center hover:bg-red-100 border"><div class="font-bold text-xs">✂️ Video Edit</div><div class="text-[10px]">CapCut Free</div></a>
+<a href="https://www.bensound.com/" target="_blank" class="bg-teal-50 p-2 rounded text-center hover:bg-teal-100 border"><div class="font-bold text-xs">🎵 Free Music</div><div class="text-[10px]">Bensound</div></a>
+<a href="https://www.tubebuddy.com/" target="_blank" class="bg-indigo-50 p-2 rounded text-center hover:bg-indigo-100 border"><div class="font-bold text-xs">📈 Analytics</div><div class="text-[10px]">TubeBuddy</div></a>
+<a href="https://studio.youtube.com/" target="_blank" class="bg-red-50 p-2 rounded text-center hover:bg-red-100 border"><div class="font-bold text-xs">📺 YouTube Studio</div><div class="text-[10px]">Upload & Manage</div></a>
+</div>
+<div class="mt-3 bg-red-50 p-3 rounded text-xs"><strong>⏰ Best Upload Time:</strong> Pakistan/India: Shaam 6-9 PM | <strong>Auto Update:</strong> YouTube Studio me Schedule video use karo – daily auto publish hogi</div>
+</div></div>
+</section>
+
+<!-- ============ GRAPHIC/WEB DESIGN ============ -->
+<section id="sec-design">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-yellow-700 cursor-pointer" onclick="tog(this)">🎨 Graphic & Web Design – A to Z Course ▼</h2>
+<div class="mt-4">
+<div class="bg-yellow-50 p-3 rounded mb-4 text-sm">
+<strong>📋 Design Learning Path (Urdu):</strong><br>
+1️⃣ Canva se shuru karo (free, easy) → 2️⃣ GIMP/Photopea seekho (Photoshop alternative) → 3️⃣ Figma seekho (UI/UX) → 4️⃣ Inkscape (logos) → 5️⃣ Blender (3D) → 6️⃣ Web: HTML/CSS → 7️⃣ VS Code → 8️⃣ Portfolio banao → 9️⃣ Freelance shuru karo!
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+<a href="https://www.canva.com/" target="_blank" class="bg-blue-50 p-2 rounded text-center hover:bg-blue-100 border"><div class="font-bold text-xs">🎨 Canva</div><div class="text-[10px]">Easy Design Free</div></a>
+<a href="https://www.photopea.com/" target="_blank" class="bg-green-50 p-2 rounded text-center hover:bg-green-100 border"><div class="font-bold text-xs">📐 Photopea</div><div class="text-[10px]">Photoshop Online</div></a>
+<a href="https://www.gimp.org/downloads/" target="_blank" class="bg-purple-50 p-2 rounded text-center hover:bg-purple-100 border"><div class="font-bold text-xs">🖌️ GIMP</div><div class="text-[10px]">Free Photoshop</div></a>
+<a href="https://www.figma.com/" target="_blank" class="bg-pink-50 p-2 rounded text-center hover:bg-pink-100 border"><div class="font-bold text-xs">✨ Figma</div><div class="text-[10px]">UI/UX Design</div></a>
+<a href="https://inkscape.org/" target="_blank" class="bg-orange-50 p-2 rounded text-center hover:bg-orange-100 border"><div class="font-bold text-xs">🔷 Inkscape</div><div class="text-[10px]">Logo/Vector</div></a>
+<a href="https://www.blender.org/download/" target="_blank" class="bg-teal-50 p-2 rounded text-center hover:bg-teal-100 border"><div class="font-bold text-xs">🎭 Blender</div><div class="text-[10px]">3D Animation</div></a>
+<a href="https://code.visualstudio.com/" target="_blank" class="bg-indigo-50 p-2 rounded text-center hover:bg-indigo-100 border"><div class="font-bold text-xs">💻 VS Code</div><div class="text-[10px]">Web Coding</div></a>
+<a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" class="bg-red-50 p-2 rounded text-center hover:bg-red-100 border"><div class="font-bold text-xs">🎬 DaVinci</div><div class="text-[10px]">Video Edit Free</div></a>
+</div>
+</div></div>
+</section>
+
+<!-- ============ WINDOWS + DRIVERS ============ -->
+<section id="sec-win">
+<div class="bg-white rounded-lg shadow p-5">
+<h2 class="text-xl font-bold text-green-700 cursor-pointer" onclick="tog(this)">🖥️ Windows Installation + Drivers (Urdu Guide) ▼</h2>
+<div class="mt-4">
+<div class="vc mb-4"><iframe src="https://www.youtube.com/embed/wwE7UlWbJHE" allowfullscreen></iframe></div>
+<a href="https://www.youtube.com/watch?v=wwE7UlWbJHE" target="_blank" class="block bg-red-600 text-white text-center py-2 rounded font-bold mb-4">📺 Complete Installation Video</a>
+
+<div class="bg-green-50 p-4 rounded mb-4">
+<h3 class="font-bold text-green-800 mb-2">📋 Installation Steps (Urdu):</h3>
+<div class="text-sm space-y-2">
+<p>1️⃣ <strong>Developer Mode:</strong> ESC+Refresh+Power ek sath → Ctrl+D → Enter → 10 min wait</p>
+<p>2️⃣ <strong>Write Protection:</strong> Laptop kholo → WP screw nikalo → Panel band karo</p>
+<p>3️⃣ <strong>UEFI Flash:</strong> Ctrl+Alt+T → shell → MrChromebox script run karo</p>
+<p>4️⃣ <strong>Bootable USB:</strong> Rufus download → Windows ISO select → GPT/UEFI → Start</p>
+<p>5️⃣ <strong>Install:</strong> USB lagao → ESC se boot → Custom install → Partitions delete → Next</p>
+<p>6️⃣ <strong>Drivers:</strong> Neeche se sab drivers download karo → Install → Restart</p>
+</div>
+</div>
+
+<h3 class="font-bold mb-2">🔧 Drivers Download (Urdu Guide):</h3>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-2 mb-3">
+<a href="https://coolstar.org/chromebook/windows-install.html" target="_blank" class="dl bg-blue-600 text-white p-3 rounded text-center text-sm font-bold">🎵 Audio Driver<br><span class="text-[10px] font-normal">CoolStar se download karo</span></a>
+<a href="https://coolstar.org/chromebook/windows-install.html" target="_blank" class="dl bg-green-600 text-white p-3 rounded text-center text-sm font-bold">🖱️ Touchpad/KB<br><span class="text-[10px] font-normal">Input devices ke liye</span></a>
+<a href="https://www.intel.com/content/www/us/en/download/19351/intel-wireless-bluetooth-for-windows-11.html" target="_blank" class="dl bg-purple-600 text-white p-3 rounded text-center text-sm font-bold">📶 WiFi/Bluetooth<br><span class="text-[10px] font-normal">Intel official site se</span></a>
+<a href="https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html" target="_blank" class="dl bg-orange-600 text-white p-3 rounded text-center text-sm font-bold">🎮 Graphics<br><span class="text-[10px] font-normal">Intel HD Graphics</span></a>
+<a href="https://rufus.ie/" target="_blank" class="dl bg-red-600 text-white p-3 rounded text-center text-sm font-bold">💾 Rufus<br><span class="text-[10px] font-normal">Bootable USB banao</span></a>
+<a href="https://www.microsoft.com/software-download/windows11" target="_blank" class="dl bg-cyan-600 text-white p-3 rounded text-center text-sm font-bold">🪟 Windows 11 ISO<br><span class="text-[10px] font-normal">Microsoft official</span></a>
+</div>
+<div class="bg-yellow-50 p-3 rounded text-xs">
+<strong>⚠️ Driver Install Order (Urdu):</strong><br>
+1. Pehle WiFi driver lagao (internet ke liye zaruri) → 2. Audio driver → 3. Touchpad/Keyboard → 4. Graphics → 5. Restart karo → Done!<br>
+<strong>💡 Tip:</strong> Sab drivers ek USB me pehle se rakh lo, kyunki WiFi ke bina download nahi hoga.
+</div>
+</div></div>
+</section>
+
+</div><!-- mainContent end -->
+
+<footer class="bg-gray-800 text-white py-4 mt-6 text-center text-sm">
+<p>💻 Complete All-in-One Guide – Educational Purpose Only</p>
+</footer>
+
+<script>
+// Zoom
+let zm=100;
+function cz(d){zm+=d;if(zm<50)zm=50;if(zm>500)zm=500;document.body.style.zoom=zm+'%';ntf('🔍 Zoom: '+zm+'%');}
+
+// Auto Hide
+let hid=false;
+function autoHide(){
+    const btn=document.getElementById('ahBtn');
+    const secs=document.querySelectorAll('#mainContent > section');
+    hid=!hid;
+    secs.forEach(s=>{s.style.display=hid?'none':'';});
+    btn.textContent=hid?'👁️ Show All':'👁️ Auto Hide';
+    btn.style.background=hid?'#16a34a':'#1f2937';
+    ntf(hid?'✅ Sab hide – koi tab click karo':'✅ Sab visible');
+}
+
+// Tab Click
+function showTab(id){
+    document.querySelectorAll('#mainContent > section').forEach(s=>{s.style.display='none';});
+    const t=document.getElementById(id);
+    if(t){t.style.display='';t.scrollIntoView({behavior:'smooth'});}
+    hid=true;
+    document.getElementById('ahBtn').textContent='👁️ Show All';
+    document.getElementById('ahBtn').style.background='#16a34a';
+}
+
+// Section Collapse
+function tog(el){const c=el.nextElementSibling;if(c.style.display==='none'){c.style.display='';el.textContent=el.textContent.replace('▶','▼');}else{c.style.display='none';el.textContent=el.textContent.replace('▼','▶');}}
+
+// Direct Download
+function directDL(url){ntf('⬇️ Download shuru...');const a=document.createElement('a');a.href=url;a.download='';document.body.appendChild(a);a.click();a.remove();}
+
+// Video Download
+function dlVid(id){window.open('https://www.y2mate.com/youtube/'+id,'_blank');ntf('⬇️ Download page opened');}
+
+// Mic Voice
+let recog=null;
+function startMic(){
+    if(!('webkitSpeechRecognition' in window)&&!('SpeechRecognition' in window)){alert('❌ Chrome browser use karein!');return;}
+    const S=window.SpeechRecognition||window.webkitSpeechRecognition;
+    recog=new S();recog.lang='ur-PK';recog.continuous=true;recog.interimResults=true;
+    recog.onstart=()=>{document.getElementById('micBtn').textContent='🔴 Recording...';document.getElementById('micBtn').style.background='#ef4444';document.getElementById('micBtn').style.color='#fff';ntf('🎤 Mic ON');};
+    recog.onresult=(e)=>{let t='';for(let i=0;i<e.results.length;i++)t+=e.results[i][0].transcript+' ';document.getElementById('voiceText').value=t;};
+    recog.onerror=(e)=>{if(recog.lang==='ur-PK'){recog.lang='hi-IN';recog.start();return;}ntf('❌ Mic error');};
+    recog.onend=()=>{document.getElementById('micBtn').textContent='🎤 Mic Start';document.getElementById('micBtn').style.background='#fff';document.getElementById('micBtn').style.color='#7c3aed';};
+    recog.start();
+}
+function stopMic(){if(recog)recog.stop();ntf('⏹ Mic stopped');}
+function copyVoice(){const t=document.getElementById('voiceText').value;if(t){navigator.clipboard.writeText(t);ntf('📋 Copied!');}else ntf('❌ Pehle bolo!');}
+function sendAI(url){const t=document.getElementById('voiceText').value;if(t)navigator.clipboard.writeText(t);window.open(url,'_blank');ntf('📋 Copied → AI me paste karo');}
+function copyText(t){navigator.clipboard.writeText(t);ntf('📋 Prompt copied! AI me paste karo');}
+
+// Daily Tips (Shareable)
+const allTips=[
+{cat:'Word',tip:'Ctrl+B = Bold, Ctrl+I = Italic, Ctrl+U = Underline',emoji:'📝'},
+{cat:'Word',tip:'Ctrl+Z = Undo (ghalti wapas), Ctrl+Y = Redo',emoji:'📝'},
+{cat:'Word',tip:'Shift+F3 se text UPPER/lower/Title case change hota hai',emoji:'📝'},
+{cat:'Word',tip:'Ctrl+A = sab select, Ctrl+C = copy, Ctrl+V = paste',emoji:'📝'},
+{cat:'Word',tip:'F7 key se spelling check hoti hai',emoji:'📝'},
+{cat:'Excel',tip:'Alt + = se auto SUM formula lagta hai',emoji:'📊'},
+{cat:'Excel',tip:'Ctrl+D = upar wali cell ka data neeche copy',emoji:'📊'},
+{cat:'Excel',tip:'F4 key se formula me $ (absolute reference) lagta hai',emoji:'📊'},
+{cat:'Excel',tip:'Ctrl+Arrow se data ke end tak jump karo',emoji:'📊'},
+{cat:'Excel',tip:'=IF(A1>50,"Pass","Fail") se pass/fail nikalo',emoji:'📊'},
+{cat:'PPT',tip:'F5 = Slideshow start, Shift+F5 = current slide se',emoji:'📽️'},
+{cat:'PPT',tip:'Ctrl+M = naya slide add karo',emoji:'📽️'},
+{cat:'PPT',tip:'Ctrl+D = selected slide duplicate karo',emoji:'📽️'},
+{cat:'InPage',tip:'Shift+Space se Urdu/English switch karo InPage me',emoji:'📖'},
+{cat:'InPage',tip:'F9 se columns adjust kar sakte ho',emoji:'📖'},
+{cat:'AI',tip:'ChatGPT ko bolo: "Mujhe bijli ka bill template do Word me"',emoji:'🤖'},
+{cat:'AI',tip:'Gemini me Mic click karo → Urdu me bolo → jawab Urdu me',emoji:'🤖'},
+{cat:'AI',tip:'Copilot se bolo: "Draw a professional logo for my shop"',emoji:'🤖'},
+{cat:'AI',tip:'Claude ko PDF upload karo → poora summarize kar dega',emoji:'🤖'},
+{cat:'AI',tip:'ChatGPT: "MS Excel me salary sheet ka formula bata do"',emoji:'🤖'},
+];
+let tipIdx=0;
+function loadMoreTips(){
+    const grid=document.getElementById('tipsGrid');
+    const batch=allTips.slice(tipIdx,tipIdx+6);
+    if(batch.length===0){tipIdx=0;grid.innerHTML='';loadMoreTips();return;}
+    batch.forEach(t=>{
+        const d=document.createElement('div');
+        d.className='bg-rose-50 p-3 rounded border border-rose-200';
+        d.innerHTML=`<div class="flex justify-between items-start"><div><span class="text-lg">${t.emoji}</span> <strong class="text-xs">${t.cat}:</strong><p class="text-xs mt-1">${t.tip}</p></div><div class="flex gap-1 mt-1"><button onclick="shareTip('${t.tip.replace(/'/g,"\\'")}')" class="bg-green-500 text-white px-2 py-0.5 rounded text-[10px]">📤WA</button><button onclick="shareTipFB('${t.tip.replace(/'/g,"\\'")}')" class="bg-blue-500 text-white px-2 py-0.5 rounded text-[10px]">📘FB</button></div></div>`;
+        grid.appendChild(d);
+    });
+    tipIdx+=6;
+}
+// Auto load first tips
+document.addEventListener('DOMContentLoaded',loadMoreTips);
+
+function shareTip(tip){window.open('https://wa.me/?text='+encodeURIComponent('💡 Tip of the Day:\n\n'+tip+'\n\n📚 More tips: '+location.href),'_blank');}
+function shareTipFB(tip){window.open('https://www.facebook.com/sharer/sharer.php?quote='+encodeURIComponent('💡 '+tip)+'&u='+encodeURIComponent(location.href),'_blank');}
+
+// Share This (WhatsApp / Facebook / Status)
+function shareThis(platform){
+    const url=location.href;
+    const msg='📚 90-Day Office Management Diploma Course\n\n✅ MS Word Complete\n✅ MS Excel Complete\n✅ PowerPoint + InPage\n✅ AI Tools (ChatGPT, Gemini)\n✅ Bills, CV, Domicile banana\n\n🔗 Free Course: '+url;
+    if(platform==='WhatsApp') window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank');
+    else if(platform==='Facebook') window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),'_blank');
+    else if(platform==='Status'){navigator.clipboard.writeText(msg);ntf('📋 Copied! WhatsApp Status me paste karo');}
+}
+
+// Generate PDF (Print as PDF)
+function generatePDF(){
+    ntf('🖨️ Print dialog khul raha hai → PDF save karo');
+    setTimeout(()=>window.print(),500);
+}
+
+// Notification
+function ntf(m){const o=document.getElementById('ntf');if(o)o.remove();const n=document.createElement('div');n.id='ntf';n.style.cssText='position:fixed;top:15px;left:50%;transform:translateX(-50%);background:#4f46e5;color:#fff;padding:8px 20px;border-radius:999px;font-weight:bold;font-size:13px;z-index:99999;box-shadow:0 4px 12px rgba(0,0,0,.3)';n.textContent=m;document.body.appendChild(n);setTimeout(()=>n.remove(),2000);}
+
+// Photo Preview
+function prevImg(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=ev=>{document.getElementById('prevI').src=ev.target.result;document.getElementById('imgPrev').classList.remove('hidden');};r.readAsDataURL(f);}
+</script>
+</body>
+</html>
